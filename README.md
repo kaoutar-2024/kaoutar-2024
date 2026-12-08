@@ -7,7 +7,6 @@
 
 I'm a Master's student in computer engineering with a focus on embedded and intelligent systems. I enjoy connecting electronics, software and AI to solve practical engineering problems, from connected sensors and robotics to industrial automation and real-time data platforms.
 
-I'm looking for a final-year internship (PFE) where I can contribute to engineering projects, strengthen my technical skills and work alongside experienced teams.
 
 ## Technical toolkit
 
