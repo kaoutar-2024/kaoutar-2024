@@ -1,6 +1,6 @@
 <h1 align="center">Kaoutar Laboub</h1>
 <p align="center"><strong>Embedded Systems · Robotics · Industrial IoT · Edge AI</strong></p>
-<p align="center">Master's student | Engineering portfolio | Morocco</p>
+<p align="center">Master's student | Engineering portfolio </p>
 <p align="center"><img src="https://img.shields.io/badge/FOCUS-Embedded%20%26%20Intelligent%20Systems-155E9A?style=for-the-badge" alt="Engineering focus"></p>
 
 ## About me
